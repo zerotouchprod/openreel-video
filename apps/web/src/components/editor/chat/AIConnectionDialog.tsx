@@ -198,7 +198,7 @@ function ConnectionForm({ onClose }: { onClose: () => void }) {
       <div className="workspace-ai-connect-content">
       <ToggleGroup type="single" value="provider" role="radiogroup" aria-label="How to power AI assist" className="workspace-ai-plans">
         <ToggleGroupItem value="hosted" disabled title="OpenReel-hosted AI is not available in this installation">
-          <strong>OpenReel AI</strong>
+          <strong>YToolkit Studio AI</strong>
           <span>Hosted service not configured</span>
         </ToggleGroupItem>
         <ToggleGroupItem value="provider">

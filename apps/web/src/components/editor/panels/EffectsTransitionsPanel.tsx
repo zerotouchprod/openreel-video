@@ -1303,7 +1303,7 @@ export const EffectsPanel: React.FC = () => {
               <strong>Effect plugins</strong>
               <p>
                 {installedPlugins.length === 0
-                  ? "No plugins installed. Install a .orplugin file to add effects built with the OpenReel plugin SDK."
+                  ? "No plugins installed. Install a .orplugin file to add effects built with the YToolkit Studio plugin SDK."
                   : "Plugins you installed. Drag one onto a clip or double-click it to apply."}
               </p>
               <Button

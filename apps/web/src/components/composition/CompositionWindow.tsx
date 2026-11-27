@@ -133,7 +133,7 @@ export const CompositionWindow: React.FC<{ compositionId: string; transport?: Li
         <p className="max-w-sm text-xs text-fg-muted">
           {status === "gone"
             ? "It was removed or the project was closed. Close this window."
-            : "Keep the OpenReel editor open with the same project, then open the composition again from its Clip menu."}
+            : "Keep the YToolkit Studio editor open with the same project, then open the composition again from its Clip menu."}
         </p>
       </div>
     );

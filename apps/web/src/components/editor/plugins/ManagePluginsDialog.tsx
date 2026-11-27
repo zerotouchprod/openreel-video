@@ -149,7 +149,7 @@ export function ManagePluginsDialog() {
             Manage Plugins
           </DialogTitle>
           <DialogDescription className="text-xs leading-5 text-fg-2">
-            Install effect plugins (.orplugin) built with the OpenReel plugin SDK. Installed plugins appear in the
+            Install effect plugins (.orplugin) built with the YToolkit Studio plugin SDK. Installed plugins appear in the
             Effects panel and are saved by id and version in your projects.
           </DialogDescription>
         </DialogHeader>

@@ -254,7 +254,7 @@ const BrowseTab: React.FC = () => {
         <Button variant="outline" size="sm" className="justify-start gap-1.5" onClick={() => fileInput.current?.click()}>
           <Upload size={13} aria-hidden /> Import template…
         </Button>
-        <p className="text-[10px] text-fg-muted">OpenReel templates (.openreel-template) and Premiere Motion Graphics Templates (.mogrt).</p>
+        <p className="text-[10px] text-fg-muted">YToolkit Studio templates (.openreel-template) and Premiere Motion Graphics Templates (.mogrt).</p>
         {mogrt && <MogrtImportReportPanel report={mogrt.report} failure={mogrt.failure} onDismiss={() => setMogrt(null)} />}
       </div>
     </div>

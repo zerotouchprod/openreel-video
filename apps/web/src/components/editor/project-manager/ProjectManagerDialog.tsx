@@ -183,7 +183,7 @@ export function ProjectManagerDialog() {
               <Check id="pm-proxies" checked={options.includeProxies} disabled={running} onChange={(on) => set("includeProxies", on)} label="Include proxies" hint="Proxies are cut with their media when it is trimmed." />
               <Check id="pm-render" checked={options.includeRenderFiles} disabled={running || (consolidate && options.trim)} onChange={(on) => set("includeRenderFiles", on)} label="Include preview (render) files" hint={consolidate && options.trim ? "Not available when trimming: trimming moves every frame." : "Copied with the project and restored when it is opened."} />
               <Check id="pm-rename" checked={options.renameToClipNames} disabled={running} onChange={(on) => set("renameToClipNames", on)} label="Rename media to clip names" hint="Files are named after the media in the Project panel." />
-              <Check id="pm-seq" checked disabled onChange={() => undefined} label="Convert image sequences to clips" hint="Always on: OpenReel turns an image sequence into a video clip when it is imported, so a project never holds one." />
+              <Check id="pm-seq" checked disabled onChange={() => undefined} label="Convert image sequences to clips" hint="Always on: YToolkit Studio turns an image sequence into a video clip when it is imported, so a project never holds one." />
             </section>
 
             <section aria-label="Destination" className="space-y-2">
