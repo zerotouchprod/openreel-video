@@ -1,0 +1,32 @@
+apiVersion: helm.toolkit.fluxcd.io/v2
+kind: HelmRelease
+metadata:
+  name: ytoolkit-studio-production
+  namespace: prod
+spec:
+  interval: 5m
+  timeout: 10m
+  releaseName: ytoolkit-studio
+  targetNamespace: prod
+  storageNamespace: prod
+  chart:
+    spec:
+      chart: ./deploy
+      reconcileStrategy: Revision
+      interval: 1m
+      sourceRef:
+        kind: GitRepository
+        name: ytoolkit-studio-production
+        namespace: flux-system
+      valuesFiles:
+        - ./deploy/values.yaml
+        - ./deploy/values-prod.yaml
+  install:
+    remediation:
+      retries: 0
+    createNamespace: false
+  upgrade:
+    remediation:
+      retries: 0
+      remediateLastFailure: true
+      strategy: rollback

@@ -1,0 +1,6 @@
+apiVersion: v2
+name: ytoolkit-studio
+description: YToolkit Studio (OpenReel Video fork) static web editor
+type: application
+version: 0.1.0
+appVersion: "0.1.0"

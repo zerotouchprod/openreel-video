@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: ytoolkit-studio
+  labels:
+    app.kubernetes.io/name: ytoolkit-studio
+spec:
+  type: {{ .Values.service.type }}
+  selector:
+    app.kubernetes.io/name: ytoolkit-studio
+  ports:
+    - port: {{ .Values.service.port }}
+      targetPort: 80
+      protocol: TCP
+      name: http

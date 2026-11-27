@@ -1,0 +1,10 @@
+.git
+node_modules
+apps/desktop
+apps/cloud
+apps/image
+apps/studio
+**/dist
+**/test-results
+**/*.png
+!apps/web/public/**/*.png

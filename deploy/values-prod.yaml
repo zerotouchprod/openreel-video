@@ -1,0 +1,11 @@
+replicaCount: 2
+
+image:
+  repository: ghcr.io/zerotouchprod/ytoolkit-studio
+  tag: "0.1.0"
+  digest: ""
+
+ingress:
+  enabled: true
+  className: traefik
+  host: studio.ytoolkit.app

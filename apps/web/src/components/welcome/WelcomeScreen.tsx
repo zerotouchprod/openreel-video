@@ -374,8 +374,14 @@ export const WelcomeScreen: React.FC<WelcomeScreenProps> = ({ initialTab }) => {
                   <OpenReelLogo className="w-full h-full" />
                 </div>
                 <span className="font-semibold text-xl text-text-primary tracking-tight">
-                  Open Reel Video
+                  YToolkit Studio
                 </span>
+                <a
+                  href="https://ytoolkit.app/tools"
+                  className="ml-2 rounded-full border border-border-subtle px-2.5 py-0.5 text-xs text-text-muted hover:text-text-primary transition-colors"
+                >
+                  ← YToolkit Tools
+                </a>
               </div>
 
               <span
